@@ -1,0 +1,5 @@
+View,Customers,Bads,Gini x100,KS x100,95% CI
+Benchmark (from the brief),,,37.9,,-
+Development OOF (5-fold),19116.0,803.0,38.13844073910844,28.712789280138324,34.6 - 41.9
+"Hold-out (20%, untouched)",4780.0,201.0,34.75774653702442,26.79026792223638,27.5 - 41.8
+Out-of-time (latest 25% of applications),5974.0,249.0,34.11830729029659,28.916995492888585,27.6 - 40.6

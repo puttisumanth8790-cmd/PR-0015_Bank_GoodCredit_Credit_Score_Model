@@ -1,0 +1,41 @@
+rank,feature,gain,cum_gain,univariate_gini,source,remark,suggested_in_brief
+1,feature_7,0.08380761888815422,0.08380761888815422,-0.237838430369274,Demographics,Anonymised demographic feature,False
+2,enq_amt_last_90,0.04624185863607877,0.130049477524233,0.15659719706013608,Enquiries,Enquiry intensity / amount feature,False
+3,total_credit_limit,0.038698927136907584,0.16874840466114058,-0.16348373669791505,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+4,feature_52,0.03786686137546329,0.20661526603660385,-0.18661206779794048,Demographics,Anonymised demographic feature,False
+5,feature_14,0.03646229323809244,0.2430775592746963,-0.10749367967647672,Demographics,Anonymised demographic feature,False
+6,feature_3,0.036306481674566925,0.2793840409492632,-0.13485177050321662,Demographics,Anonymised demographic feature,False
+7,mean_dpd,0.03605423942384763,0.31543828037311084,0.06730120264483541,Account history,Delinquency depth / recency derived from the payment-history string,False
+8,mean_diff_open_enquiry_dt,0.03400680002673853,0.34944508039984934,-0.16626402678485297,Enquiries,Average days between enquiry date and application date,True
+9,total_diff_lastpaymt_opened_dt,0.03339821274138795,0.3828432931412373,-0.17212536925854338,Account history,"Total days between account opened date and last payment date, all accounts",True
+10,n_acct_type_10,0.030145729165635415,0.4129890223068727,-0.1939740389527913,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+11,max_util,0.028834440708057078,0.44182346301492975,0.050662762287171814,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+12,feature_66,0.027942965366079563,0.4697664283810093,-0.053211550949966435,Demographics,Anonymised demographic feature,False
+13,balance_to_high_credit,0.02566321963596828,0.4954296480169776,0.12145883732135854,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+14,mean_rate_of_interest,0.025061554643333563,0.5204912026603111,-0.014861117994277251,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+15,min_acct_age_days,0.023685640151232312,0.5441768428115434,-0.10077183531777134,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+16,utilisation_trend,0.023588555671613,0.5677653984831564,0.025171772256105784,Account history,[total balance / total limit] / [mean balance / (mean limit + mean cash limit)],True
+17,feature_48,0.023302186122380962,0.5910675846055374,0.0021343268591089704,Demographics,Anonymised demographic feature,False
+18,perc_unsecured_others,0.023101711696081325,0.6141692963016188,-0.04082098463542183,Enquiries,Share of enquiries that are not for secured products,True
+19,payment_history_avg_dpd_0_29_bucket,0.023039491872859662,0.6372087881744785,-0.17337634990937645,Account history,Mean (over accounts) number of months in the 0-29 DPD bucket across the payment history,True
+20,min_diff_open_enquiry_dt,0.022235994668755348,0.6594447828432338,-0.11887475745729525,Enquiries,Days since the most recent enquiry,False
+21,feature_21,0.022048042667794355,0.6814928255110282,0.0014421972863052357,Demographics,Anonymised demographic feature,False
+22,feature_38,0.02154410931514939,0.7030369348261776,-0.004716178253354131,Demographics,Anonymised demographic feature,False
+23,Ratio_currbalance_creditlimit,0.021063560952015548,0.7241004957781931,0.10270929290719355,Account history,Total current balance / total credit limit,True
+24,mean_actual_payment,0.019881379216686194,0.7439818749948793,0.023590040121181266,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+25,total_enq_amt,0.019794580186872395,0.7637764551817517,0.01690316351907084,Enquiries,Enquiry intensity / amount feature,False
+26,feature_2,0.01976495489688305,0.7835414100786348,-0.02507898661839769,Demographics,Anonymised demographic feature,False
+27,total_cur_balance,0.019309632597891372,0.8028510426765262,0.0027192844721226628,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+28,min_days_since_last_paymt,0.01876869316615277,0.821619735842679,0.08508807371006255,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+29,feature_22,0.018566429597978735,0.8401861654406577,-0.050269089342313,Demographics,Anonymised demographic feature,False
+30,feature_20,0.01701066765062304,0.8571968330912808,0.07990111618644091,Demographics,Anonymised demographic feature,False
+31,feature_16,0.016499688436865282,0.8736965215281461,0.02617246702031162,Demographics,Anonymised demographic feature,False
+32,count_enquiry_recency_365,0.015734869394490206,0.8894313909226363,0.16054101166929913,Enquiries,# enquiries in the 365 days before application,True
+33,feature_77,0.015640097021610073,0.9050714879442464,-0.0019646605902795544,Demographics,Anonymised demographic feature,False
+34,share_accts_ever_30p,0.015332327076921986,0.9204038150211684,0.054922365271552254,Account history,Delinquency depth / recency derived from the payment-history string,False
+35,mean_days_since_last_paymt,0.014330437656975326,0.9347342526781437,-0.0482133636386185,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+36,mean_acct_age_days,0.01351975594072961,0.9482540086188733,-0.13082710980005285,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+37,mean_diff_lastpaymt_opened_dt,0.013307653637666094,0.9615616622565394,-0.17285157004021368,Account history,Average days between account opened date and last payment date,True
+38,feature_45,0.012850190103708175,0.9744118523602475,-0.009073643252970998,Demographics,Anonymised demographic feature,False
+39,share_high_util,0.012842254449528334,0.9872541068097759,0.07716241314217465,Account history,"Account-level aggregate (balances, limits, ages, mix, interest)",False
+40,payment_history_mean_length,0.012745893190224195,1.0,-0.1551214834285698,Account history,Average length (months) of the payment-history string,True

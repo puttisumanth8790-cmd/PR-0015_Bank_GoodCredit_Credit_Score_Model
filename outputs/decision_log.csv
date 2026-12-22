@@ -1,0 +1,13 @@
+Area,What I found,Decision
+Target,"overall bad rate is 4.20% (1,004 bad of 23,896) - heavily imbalanced","no re-sampling: Gini/AUC only depends on ranking. Use stratified splits, regularised models and report CIs because events are few"
+Leakage,110 enquiries are dated after the application date or have no date,excluded from all recency features
+Features,"75% of applications never show a 30+ DPD month, so min_months_last_30_plus is empty for them",treated as 'never delinquent' (value 999) rather than missing; customers with no account history stay missing
+Screening,"2 features are >70% missing: ['total_amt_past_due', 'past_due_to_balance']",dropped
+Screening,"2 features are constant: ['feature_6', 'has_account_info']",dropped
+Screening,17 features are near-duplicates (|Spearman| > 0.95) of another feature,dropped the weaker member of each pair
+Modelling,"only 1004 bad customers among 23,896 applications (4.2%)",regularised models + 5-fold CV + untouched 20% hold-out + bootstrap CI instead of trusting one split
+Features,payment history is a fixed-width string of monthly DPD tokens,"parsed into depth/recency/frequency of delinquency per account, then aggregated per application"
+Features,"enquiry dates, amounts and purposes are available per application","built recency windows (30/90/180/365 days), intensity, amount and secured/unsecured mix"
+Feature selection,CV Gini is flat (within one standard error) for k >= 40; best single k was 123,"kept the top 40 features by gain (simpler model, equivalent accuracy)"
+Feature selection,CV Gini is flat (within one standard error) for k >= 40; best single k was 123,"kept the top 40 features by gain (simpler model, equivalent accuracy)"
+Model choice,best out-of-fold Gini on the development set came from 'Ensemble (LR + RF + LightGBM)',used as the final scoring model (hold-out stays untouched until §8)
